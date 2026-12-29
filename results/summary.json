@@ -1,0 +1,7 @@
+{
+  "project_id": "F-06",
+  "data_origin": "synthetic_multi_study_dataset",
+  "R2_random_kfold": 0.1358696733784107,
+  "R2_LOSO_group": -2.1634894113155,
+  "optimism_gap": 2.299359084693911
+}
